@@ -204,54 +204,65 @@ A full-stack healthcare application built with Next.js and NestJS.
 ![NextAuth.js](https://img.shields.io/badge/NextAuth.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 
+
 <!-- ==================== GITHUB STATS ==================== -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EngrArfin&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=EngrArfin&theme=gruvbox&hide_border=true&include_all_commits=true&count_private=true&show_icons=true"
+    alt="GitHub Stats"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EngrArfin&theme=gruvbox&hide_border=false" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=EngrArfin&theme=gruvbox&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngrArfin&theme=gruvbox&hide_border=false&layout=compact" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=EngrArfin&theme=gruvbox&hide_border=true&layout=compact&langs_count=10"
+    alt="Top Languages"
+  />
 </p>
 
 <!-- ==================== TROPHIES ==================== -->
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=EngrArfin&theme=gruvbox&no-frame=true&margin-w=4" alt="GitHub Trophies" />
-</p>
+<!--
+GitHub Profile Trophy's public Vercel deployment
+is currently unavailable. Add this section again
+after deploying your own instance.
+-->
 
 <!-- ==================== CONNECT ==================== -->
 
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/s-arfin/" target="_blank">
+  <a href="https://www.linkedin.com/in/s-arfin/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/EngrArfin" target="_blank">
+  <a href="https://github.com/EngrArfin">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://s-arfin-dev.vercel.app/" target="_blank">
+  <a href="https://s-arfin-dev.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://facebook.com/engrarfin" target="_blank">
+  <a href="https://facebook.com/engrarfin">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="https://x.com/ArfinSamsel" target="_blank">
+  <a href="https://x.com/ArfinSamsel">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
 </p>
 
 <p align="center">
-  📧 <b>Email:</b> <a href="mailto:arfin.cse.green.edu.bd@gmail.com">arfin.cse.green.edu.bd@gmail.com</a>
+  📧 <b>Email:</b>
+  <a href="mailto:arfin.cse.green.edu.bd@gmail.com">arfin.cse.green.edu.bd@gmail.com</a>
   <br/>
   📱 <b>WhatsApp:</b> +8801952487468
   <br/>
@@ -267,5 +278,9 @@ A full-stack healthcare application built with Next.js and NestJS.
 </p>
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=EngrArfin&icon=0&color=10" alt="Profile Views" />
+  <img
+    src="https://komarev.com/ghpvc/?username=EngrArfin&label=Profile%20Views&color=0e75b6&style=flat"
+    alt="Profile Views"
+  />
 </p>
+
